@@ -1,0 +1,13 @@
+.wishlist-page { padding: 40px 0 80px; min-height: 70vh; }
+.wishlist-page .section-header { margin-bottom: 32px; }
+.wishlist-page .section-header h1 { font-size: 28px; font-weight: 800; }
+.wishlist-page .section-header p { color: var(--gray); margin-top: 6px; }
+.empty-wishlist { text-align: center; padding: 80px 20px; }
+.empty-wishlist .material-icons { font-size: 80px; color: var(--gray-lighter); margin-bottom: 20px; }
+.empty-wishlist h2 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+.empty-wishlist p { color: var(--gray); margin-bottom: 28px; }
+.wishlist-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+
+@media (max-width: 1100px) { .wishlist-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 800px) { .wishlist-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .wishlist-grid { grid-template-columns: 1fr 1fr; gap: 12px; } }

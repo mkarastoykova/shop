@@ -1,0 +1,20 @@
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px); }
+.auth-modal { background: #fff; border-radius: 12px; padding: 40px; max-width: 420px; width: 100%; position: relative; box-shadow: 0 20px 60px rgba(0,0,0,0.2); animation: slideUp 0.3s ease; }
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.modal-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: var(--transition); }
+.modal-close:hover { background: var(--gray-lighter); }
+.auth-logo { text-align: center; margin-bottom: 24px; }
+.auth-tabs { display: flex; gap: 0; background: var(--bg); border-radius: var(--radius); padding: 4px; margin-bottom: 24px; }
+.auth-tabs button { flex: 1; padding: 10px; border-radius: 6px; font-weight: 600; font-size: 14px; transition: var(--transition); color: var(--gray); }
+.auth-tabs button.active { background: #fff; color: var(--dark); box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.auth-form { display: flex; flex-direction: column; gap: 16px; }
+.forgot-link { font-size: 12px; color: var(--primary); font-weight: 600; text-align: right; }
+.auth-error { color: #f44336; font-size: 13px; font-weight: 500; }
+.auth-terms { font-size: 11px; color: var(--gray-light); text-align: center; }
+.auth-terms a { color: var(--primary); }
+.social-auth { margin-top: 20px; border-top: 1px solid var(--gray-lighter); padding-top: 20px; }
+.social-auth p { text-align: center; font-size: 12px; color: var(--gray); margin-bottom: 12px; }
+.social-auth-btns { display: flex; gap: 12px; }
+.social-auth-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border: 2px solid var(--gray-lighter); border-radius: var(--radius); font-size: 13px; font-weight: 600; transition: var(--transition); }
+.social-auth-btn:hover { border-color: var(--dark); }
+.social-auth-btn.google img { width: 16px; height: 16px; }

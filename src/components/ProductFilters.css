@@ -1,0 +1,22 @@
+.filters-panel { background: #fff; border-radius: var(--radius); padding: 0; }
+.filters-header { display: flex; align-items: center; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--gray-lighter); margin-bottom: 8px; }
+.filters-header h3 { font-size: 16px; font-weight: 700; flex: 1; }
+.filter-badge { background: var(--primary); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 12px; }
+.clear-filters { font-size: 12px; color: var(--primary); font-weight: 600; }
+.close-filters { display: none; color: var(--gray); }
+.filter-group { border-bottom: 1px solid var(--gray-lighter); padding: 12px 0; }
+.filter-toggle { width: 100%; text-align: left; display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 700; padding: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+.filter-toggle .material-icons { font-size: 18px; color: var(--gray); }
+.filter-options { padding-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.filter-radio, .filter-checkbox { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; padding: 3px 0; }
+.filter-radio input, .filter-checkbox input { accent-color: var(--primary); width: 15px; height: 15px; }
+.size-grid { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+.size-filter-btn { padding: 6px 12px; border: 1.5px solid var(--gray-lighter); border-radius: 4px; font-size: 12px; font-weight: 600; background: #fff; cursor: pointer; transition: var(--transition); }
+.size-filter-btn:hover { border-color: var(--dark); }
+.size-filter-btn.active { border-color: var(--dark); background: var(--dark); color: #fff; }
+.color-grid { flex-direction: row; flex-wrap: wrap; gap: 6px; }
+.color-filter-btn { display: flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1.5px solid var(--gray-lighter); border-radius: 20px; font-size: 12px; background: #fff; cursor: pointer; transition: var(--transition); }
+.color-filter-btn:hover { border-color: var(--dark); }
+.color-filter-btn.active { border-color: var(--dark); background: var(--gray-lighter); }
+.color-swatch { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid rgba(0,0,0,0.15); }
+@media (max-width: 900px) { .close-filters { display: flex; align-items: center; } }

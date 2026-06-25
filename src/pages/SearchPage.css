@@ -1,0 +1,32 @@
+.search-page { padding: 40px 0 80px; min-height: 70vh; }
+.search-hero { text-align: center; padding: 40px 20px 48px; }
+.search-hero h1 { font-size: 32px; font-weight: 800; margin-bottom: 8px; }
+.search-hero p { color: var(--gray); margin-bottom: 32px; }
+.search-input-large { display: flex; gap: 0; max-width: 620px; margin: 0 auto; box-shadow: var(--shadow-lg); border-radius: var(--radius); overflow: hidden; border: 2px solid var(--primary); }
+.search-input-large input { flex: 1; padding: 16px 20px; font-size: 16px; border: none; outline: none; }
+.search-input-large button { padding: 16px 22px; background: var(--primary); border: none; cursor: pointer; display: flex; align-items: center; }
+.search-input-large button .material-icons { color: #fff; font-size: 22px; }
+
+.popular-searches { margin-top: 24px; }
+.popular-searches p { font-size: 13px; color: var(--gray); margin-bottom: 12px; }
+.popular-terms { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.popular-terms button { padding: 8px 16px; border-radius: 20px; border: 1px solid var(--gray-lighter); background: #fff; font-size: 13px; cursor: pointer; transition: all var(--transition); }
+.popular-terms button:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+.search-results-section { margin-top: 16px; }
+.search-results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 10px; }
+.search-results-header h2 { font-size: 20px; font-weight: 700; }
+.search-results-header span { color: var(--gray); font-size: 14px; }
+.search-results-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.no-results { text-align: center; padding: 60px 20px; }
+.no-results .material-icons { font-size: 60px; color: var(--gray-lighter); margin-bottom: 16px; }
+.no-results h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.no-results p { color: var(--gray); }
+
+@media (max-width: 1100px) { .search-results-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 800px) { .search-results-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) {
+  .search-hero h1 { font-size: 24px; }
+  .search-input-large input { padding: 12px 14px; font-size: 14px; }
+  .search-results-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+}
